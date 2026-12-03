@@ -16,6 +16,16 @@ Keep it proportional: a simple question goes straight to an answer.
 | ESP32 / Arduino / firmware / pin map | `esp32-embedded` | Espressif datasheet via Firecrawl |
 | LoRa, Wi-Fi range, antenna, link budget | `rf-link-budget` | — |
 | Subnet, VLAN, Cisco, Packet Tracer | `network-lab` | — |
+| Battery life, sleep current, regulator, charger | `power-battery-budget` | `circuit-design-check` ldo |
+| 125 kHz LF RFID coil, LC tank, Q | `lf-rfid-coil` | — |
+| BOM, parts cost, budget THB | `bom-cost-check` | `anthropic-skills:xlsx` |
+| dBm, SNR, Shannon, ADC bits, wavelength | `telecom-calc` | `rf-link-budget` for full link |
+| Thai report / lab report / handoff page | `engineering-report-th` | `anthropic-skills:docx|pdf` for file output |
+| Handwriting → font (TTF) | `handwriting-font-pipeline` | — |
+| Datasheet page lookup (pinout, register) | PartsPlan plugin (if enabled) | Firecrawl search + `anthropic-skills:pdf` |
+| PCB/KiCad review | BoardRepo / Text To Cad `pcb` (if enabled) | `circuit-design-check` checklist |
+| 3D enclosure / STL / drawing | Text To Cad plugin (if enabled) | `claude-for-manufacturing` Fusion skills |
+| Estimate / sanity-check a number | Napkin Math (if enabled) | show equations manually |
 | Bug / failing test | `superpowers:systematic-debugging` | `mattpocock-skills:diagnosing-bugs` |
 | New feature / build something | `superpowers:brainstorming` → `superpowers:writing-plans` | `feature-dev` plugin |
 | Code review | `code-review` (built-in) | `mattpocock-skills:code-review`, `pr-review-toolkit` |

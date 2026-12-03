@@ -5,7 +5,7 @@ Updated 2026-12-03 by JP (Claude). Re-check with `python3 tools/skill_registry.p
 Legend — Status: ✅ installed · 🟡 pending user approval (install card shown) · ⏭ skipped (duplicate/covered) · ❓ not found / not verified · 🔐 needs account/paid/privileged approval · ⛔ failed security review
 Source tier: A = Anthropic · P = partner · C = community · U = user custom
 
-## Custom skills (this repo, plugin `jp-engineering-skills` v1.0.1)
+## Custom skills (this repo, plugin `jp-engineering-skills` v2.0.0)
 | Skill | Purpose | Scripts | Tests | Status |
 |---|---|---|---|---|
 | jp-skill-router | intent → skill/tool routing + fallbacks | — | — | ✅ Code (verified load) · zip ready for claude.ai |
@@ -14,6 +14,14 @@ Source tier: A = Anthropic · P = partner · C = community · U = user custom
 | circuit-design-check | LED/divider/RC/wire/LDO + schematic checklist | circuit_calc.py | 5 | ✅ Code · zip ready |
 | rf-link-budget | FSPL, budget, LoRa sensitivity, range, Fresnel | link_budget.py | 4 | ✅ Code · zip ready |
 | network-lab | VLSM + Cisco IOS templates + verification | subnet_calc.py | 4 | ✅ Code · zip ready |
+| power-battery-budget | duty-cycle current, runtime, charge, regulator | power_budget.py | 3 | 🆕 v2 · zip ready |
+| lf-rfid-coil | LF coil L/turns, resonant C, Q | lf_coil.py | 4 | 🆕 v2 · zip ready |
+| bom-cost-check | BOM totals, problems, budget | bom_check.py | 2 | 🆕 v2 · zip ready |
+| telecom-calc | dBm, Shannon, noise, ADC, bitrate, λ | telecom.py | 3 | 🆕 v2 · zip ready |
+| engineering-report-th | Thai report structure + checklist | — | — | 🆕 v2 · zip ready |
+| handwriting-font-pipeline | PDF → glyphs → TTF, Thai marks | — | — | 🆕 v2 · zip ready |
+
+v2 plugin candidates (34 items, catalog search 2026-12-03): see `PLUGIN_SHORTLIST_V2.md`.
 
 ## Master list (60)
 | # | Item | Type | Tier | Status | Resolution |

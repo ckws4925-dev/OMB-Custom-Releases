@@ -1,6 +1,6 @@
 # Routing table — extended (JP)
 
-Updated: 2026-12-03 by JP (Claude). Source of truth for *what is installed* is `SKILL_REGISTRY.md` at repo root.
+Updated: 2026-12-03 by JP (Claude) — v2.0.0. Source of truth for *what is installed* is `SKILL_REGISTRY.md` at repo root.
 
 ## Overlap resolution
 
@@ -14,6 +14,10 @@ Updated: 2026-12-03 by JP (Claude). Source of truth for *what is installed* is `
 | Memory | Notion MCP (Noi), `notion-memory` plugin, Claude auto-memory | Noi via `noi-memory-protocol` | single source of truth |
 | Web scraping | Firecrawl connector, firecrawl plugin, Playwright | Firecrawl connector | already connected; plugin duplicates it |
 | Browser automation | pre-installed Playwright (Code), playwright MCP, `chrome-browser` skill | pre-installed Playwright in Code; chrome-browser in Cowork |
+| Power / battery | `power-battery-budget`, `circuit-design-check` ldo | power-battery-budget | duty-cycle + runtime + regulator in one |
+| Telecom math | `telecom-calc`, `rf-link-budget` | telecom-calc for single numbers; rf-link-budget for a full link |
+| Report writing | `engineering-report-th`, `anthropic-skills:docx`, `notion-memory:notion-knowledge-capture` | engineering-report-th for structure, docx/Notion for output |
+| ESP32 | `esp32-embedded` (custom), ESP32-AI-Agent-Skill (community) | custom first | ours has tested pin checker; community adds LVGL/Waveshare refs |
 | Humanize text | humanizer plugins | not installed | community, overlap with own writing rules |
 
 ## Priority order

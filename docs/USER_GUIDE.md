@@ -5,7 +5,7 @@
 ## สิ่งที่ต้องทำเอง (3 ขั้น)
 1. **อนุมัติ plugin** ในการ์ดที่ JP ส่งในแชต (แนะนำติ๊กออก skill-creator เพราะมีแล้ว) → จะ sync ไป Chat/Cowork/Code อัตโนมัติ
 2. **อัปโหลด custom skills ไป claude.ai** (ให้ใช้ใน Chat + Cowork):
-   claude.ai → Settings → Capabilities → Skills → Upload (ชื่อเมนูอาจต่างเล็กน้อย) → เลือกไฟล์ใน `dist/*.zip` ทีละไฟล์ (6 ไฟล์) ตรวจ SHA256 ใน `dist/SHA256SUMS`
+   claude.ai → Settings → Capabilities → Skills → Upload (ชื่อเมนูอาจต่างเล็กน้อย) → เลือกไฟล์ใน `dist/*.zip` ทีละไฟล์ (12 ไฟล์ — v2 เพิ่ม 6) ตรวจ SHA256 ใน `dist/SHA256SUMS`
 3. **Claude Code บนโน้ตบุ๊ก** (ถ้าใช้):
    ```bash
    claude plugin marketplace add ckws4925-dev/OMB-Custom-Releases
@@ -18,6 +18,9 @@
 - "ESP32-S3 N16R8 ต่อ LED ขา 35 ได้ไหม" → esp32-embedded รัน pin checker
 - "LED 5V Vf 2V 20mA ใช้ R เท่าไร" → circuit-design-check
 - "LoRa SF10 ไกลสุดกี่กิโล" → rf-link-budget
+- "แบต 1000 mAh ESP32 deep sleep อยู่ได้กี่วัน" → power-battery-budget
+- "ขด 125 kHz เส้นผ่าน 40 มม. ต้องพันกี่รอบ" → lf-rfid-coil
+- "เช็ก BOM ไฟล์นี้ งบ 1,450" → bom-cost-check
 - "แบ่ง subnet 192.168.1.0/24 ให้ 3 แผนก + config Packet Tracer" → network-lab
 - งานส่วนตัว/โปรเจกต์ → JP อ่าน/อัปเดต Noi ตาม noi-memory-protocol
 
