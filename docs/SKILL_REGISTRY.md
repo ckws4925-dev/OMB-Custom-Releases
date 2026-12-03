@@ -38,9 +38,9 @@ Source tier: A = Anthropic · P = partner · C = community · U = user custom
 | 18 | Triage | skill | C | ⏭ | covered by `engineering:incident-response` + systematic-debugging |
 | 19 | Codebase Design | skill | C | ✅ | `mattpocock-skills:codebase-design` |
 | 20 | Prototype | skill | C | ✅ | `mattpocock-skills:prototype` |
-| 21 | Last30days | skill | C | 🔐 | needs Reddit/X API keys; not reviewed |
+| 21 | Last30days | skill | C | ⏭ | user decision 2026-12-03: skip paid tools |
 | 22 | Firecrawl | connector | P | ✅ | connector connected (plugin = duplicate) |
-| 23 | Apify | MCP | P | 🔐 | paid account + API token |
+| 23 | Apify | MCP | P | ⏭ | user decision 2026-12-03: skip paid tools |
 | 24 | Context7 | MCP plugin | P | 🟡 | card; needs Context7 sign-in |
 | 25 | Scientific Agent Skills | skills | C | ❓ | not in catalog; Firecrawl research tools cover paper search |
 | 26 | Agent Browser | CLI | C | ⏭ | Playwright pre-installed in Code; `chrome-browser` skill for Cowork |
@@ -57,19 +57,19 @@ Source tier: A = Anthropic · P = partner · C = community · U = user custom
 | 37 | HyperFrames | skill | C | ❓ | not in catalog |
 | 38 | FFmpeg Skill | skill | C | ❓ | not in catalog; `ffmpeg` binary present in Code container |
 | 39 | Web Design Guidelines | skill | P | ⏭ | covered by impeccable + `design:accessibility-review` |
-| 40 | Humanizer | skill | C | 🔐 | optional; community; user decides (prefer contained `blader` version) |
+| 40 | Humanizer | skill | C | 🟡 | card (contained `blader` version) |
 | 41–44 | PDF / DOCX / XLSX / PPTX | skills | A | ✅ | `anthropic-skills:*` |
 | 45 | Notion | connector | P | ✅ | connected |
 | 46 | Google Drive | connector | A | ✅ | connected |
 | 47 | Gmail | connector | A | ✅ | connected |
 | 48 | Google Calendar | connector | A | ✅ | connected |
-| 49 | Obsidian Skills | plugin | C | 🔐 | needs local vault/CLI on laptop |
+| 49 | Obsidian Skills | plugin | C | 🟡 | card; works on laptop only |
 | 50 | MCP Builder | skill | A | ⏭ | covered by `plugin-dev:mcp-integration` (card) |
 | 51 | GitHub MCP | MCP | P | ✅ partial | `gh` CLI works; engineering GitHub MCP blocked by cloud network |
-| 52 | Supabase MCP | plugin | P | 🔐 | needs Supabase account |
-| 53 | Vercel MCP | plugin | P | 🔐 | needs Vercel account |
+| 52 | Supabase MCP | plugin | P | 🟡 | card; free tier, sign-in needed |
+| 53 | Vercel MCP | plugin | P | 🟡 | card; Hobby free, sign-in needed |
 | 54 | Figma MCP | MCP | P | ✅ partial | in `design` plugin; blocked by cloud network, works in Chat/desktop |
-| 55 | Desktop Commander | MCP | C | 🔐 | full local shell/file access — local only, high privilege |
+| 55 | Desktop Commander | MCP | P | 🟡 | card; high privilege, keep permission prompts on |
 | 56 | Composio | MCP | C | ⛔ | broad OAuth aggregator to 3rd-party servers; data-exfiltration surface vs least privilege |
 | 57 | Agent SDK Dev | plugin | A | 🟡 | card |
 | 58 | Commit Commands | plugin | A | 🟡 | card |
@@ -81,8 +81,8 @@ Source tier: A = Anthropic · P = partner · C = community · U = user custom
 |---|---|
 | ✅ Already installed | 22 |
 | ✅ Newly installed (custom, Code) | 6 custom skills (not in the 60) |
-| 🟡 Pending your approval (card) | 11 |
-| ⏭ Skipped — duplicate/covered | 7 |
+| 🟡 Pending your approval (card) | 16 |
+| ⏭ Skipped — duplicate/covered/paid | 9 |
 | ❓ Not found / not verified | 12 |
-| 🔐 Needs account / paid / privileged approval | 7 |
+| 🔐 Needs account / paid / privileged approval | 0 |
 | ⛔ Failed security review | 1 |
