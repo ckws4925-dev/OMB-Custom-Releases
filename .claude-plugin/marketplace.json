@@ -1,0 +1,15 @@
+{
+  "name": "jp-marketplace",
+  "owner": {
+    "name": "ckws4925-dev"
+  },
+  "plugins": [
+    {
+      "name": "jp-engineering-skills",
+      "source": "./",
+      "description": "JP custom engineering + routing + memory skills",
+      "version": "1.0.1"
+    }
+  ],
+  "description": "JP (Claude) custom skills for Jem: engineering, routing, Noi memory"
+}

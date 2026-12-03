@@ -1,0 +1,34 @@
+[
+ {
+  "wall_s": 13.9,
+  "skills": [
+   "jp-engineering-skills:esp32-embedded"
+  ],
+  "result": "Neither pin works. I couldn't run the skill's pin checker because the command wasn't approved, so this is from the ESP32 datasheet, not a script check:\n\n- **GPIO6: No.** GPIO6–11 connect to the module's internal SPI flash, and driving one usually crashes or stops the chip booting.\n- **GPIO34: No.** GPIO34–39 are input-only, with no output driver and no internal pull-up/pull-down, so they can't drive a relay.\n- **Use instead:** GPIO25/26/27/32/33 (e.g. LED→GPIO25, relay→GPIO26 through a transistor or relay module, with a flyback diode); avoid the boot-mode pins 0/2/5/12/15.",
+  "out_tok": 774,
+  "in_tok": 179048,
+  "cost_usd": 0.1811586,
+  "pass": true,
+  "task": "esp32_pins"
+ },
+ {
+  "wall_s": 9.7,
+  "skills": [],
+  "result": "**150 Ω**\n\nR = (5 − 3.0) V / 15 mA = 133 Ω. The nearest E24 value, 130 Ω, would give 15.4 mA, which is over the limit, so round up to 150 Ω for 13.3 mA.",
+  "out_tok": 304,
+  "in_tok": 43941,
+  "cost_usd": 0.134559,
+  "pass": true,
+  "task": "led_resistor"
+ },
+ {
+  "wall_s": 8.6,
+  "skills": [],
+  "result": "- SALES: 192.168.1.0/26\n- IT: 192.168.1.64/27\n- WAN1: 192.168.1.96/30\n- WAN2: 192.168.1.100/30",
+  "out_tok": 227,
+  "in_tok": 43943,
+  "cost_usd": 0.1330194,
+  "pass": true,
+  "task": "vlsm"
+ }
+]

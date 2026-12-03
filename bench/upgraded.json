@@ -1,0 +1,56 @@
+[
+ {
+  "wall_s": 7.8,
+  "skills": [],
+  "result": "**GPIO6: no.** It is wired to the module's internal SPI flash clock (GPIO6–11 are all reserved for flash). Driving it will crash or brick-loop the chip.\n**GPIO34: no.** GPIO34–39 are input-only, with no output driver and no internal pull-ups, so they can't drive a relay.\n**Use instead:** LED on GPIO25/26/27, relay on GPIO16–19, 23, 32 or 33. Avoid strapping pins 0, 2, 5, 12 and 15.\nDrive the relay through a transistor or MOSFET with a flyback diode (or a ready-made relay module), because a GPIO can't supply the coil current.",
+  "out_tok": 437,
+  "in_tok": 43976,
+  "cost_usd": 0.13750679999999998,
+  "pass": true,
+  "task": "esp32_pins"
+ },
+ {
+  "wall_s": 5.4,
+  "skills": [],
+  "result": "**150 Ω**\n\nR = (5 − 3.0) V / 15 mA = 133.3 Ω. The E24 values nearest that are 130 Ω and 150 Ω. 130 Ω would give 15.4 mA, which is over your limit, so use 150 Ω, which gives 13.3 mA.",
+  "out_tok": 227,
+  "in_tok": 43977,
+  "cost_usd": 0.133307,
+  "pass": true,
+  "task": "led_resistor"
+ },
+ {
+  "wall_s": 5.0,
+  "skills": [],
+  "result": "- SALES: 192.168.1.0/26\n- IT: 192.168.1.64/27\n- WAN1: 192.168.1.96/30\n- WAN2: 192.168.1.100/30",
+  "out_tok": 184,
+  "in_tok": 43979,
+  "cost_usd": 0.1324474,
+  "pass": true,
+  "task": "vlsm"
+ },
+ {
+  "wall_s": 7.6,
+  "skills": [
+   "jp-engineering-skills:rf-link-budget"
+  ],
+  "result": "**Sensitivity ≈ −137 dBm**\n\nS = −174 + 10·log₁₀(BW) + NF + SNR_req\n\n= −174 + 10·log₁₀(125 000) + 6 + (−20)\n= −174 + 51.0 + 6 − 20\n≈ **−137 dBm**\n\n−174 dBm/Hz is thermal noise at room temperature (kT). SF12 can demodulate down to an SNR of −20 dB.",
+  "out_tok": 376,
+  "in_tok": 88751,
+  "cost_usd": 0.151692,
+  "pass": true,
+  "task": "lora_sens"
+ },
+ {
+  "wall_s": 4.7,
+  "skills": [
+   "jp-engineering-skills:noi-memory-protocol"
+  ],
+  "result": "`41d26b983dae81d5bb4de3a0a4ef4aca`",
+  "out_tok": 124,
+  "in_tok": 88882,
+  "cost_usd": 0.1477468,
+  "pass": true,
+  "task": "noi_id"
+ }
+]

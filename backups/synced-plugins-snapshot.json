@@ -1,0 +1,119 @@
+[
+ {
+  "name": "design",
+  "version": "1.2.0",
+  "skills": [
+   "accessibility-review",
+   "design-critique",
+   "design-handoff",
+   "design-system",
+   "research-synthesis",
+   "user-research",
+   "ux-copy"
+  ],
+  "hooks": false
+ },
+ {
+  "name": "superpowers",
+  "version": "7.0.2",
+  "skills": [
+   "brainstorming",
+   "diagnosing-superpowers",
+   "dispatching-parallel-agents",
+   "executing-plans",
+   "finishing-a-development-branch",
+   "receiving-code-review",
+   "requesting-code-review",
+   "subagent-driven-development",
+   "systematic-debugging",
+   "test-driven-development",
+   "using-git-worktrees",
+   "using-superpowers",
+   "verification-before-completion",
+   "writing-plans",
+   "writing-skills"
+  ],
+  "hooks": true
+ },
+ {
+  "name": "mattpocock-skills",
+  "version": "1.2.3",
+  "skills": [
+   "deprecated",
+   "engineering",
+   "in-progress",
+   "misc",
+   "productivity"
+  ],
+  "hooks": false
+ },
+ {
+  "name": "frontend-design",
+  "version": "1.1.1",
+  "skills": [
+   "frontend-design"
+  ],
+  "hooks": false
+ },
+ {
+  "name": "engineering",
+  "version": "1.2.0",
+  "skills": [
+   "architecture",
+   "code-review",
+   "debug",
+   "deploy-checklist",
+   "documentation",
+   "incident-response",
+   "standup",
+   "system-design",
+   "tech-debt",
+   "testing-strategy"
+  ],
+  "hooks": false
+ },
+ {
+  "name": "notion-memory",
+  "version": "2.0.1",
+  "skills": [
+   "notion-knowledge-capture",
+   "notion-meeting-intelligence",
+   "notion-memory",
+   "notion-research-documentation",
+   "notion-spec-to-implementation"
+  ],
+  "hooks": false
+ },
+ {
+  "name": "reverse-engineering",
+  "version": "2.2.3",
+  "skills": [
+   "reverse-engineering"
+  ],
+  "hooks": false
+ },
+ {
+  "name": "claude-for-manufacturing",
+  "version": "1.0.0",
+  "skills": [
+   "breakdown-diagnosis",
+   "breakdown-to-next-report",
+   "custom-connector",
+   "customer-inquiry-intake",
+   "daily-production-report",
+   "data-consolidate",
+   "design-space-explore",
+   "inspection-to-capa",
+   "morning-plant-pulse",
+   "ncr-writeup",
+   "onboarding",
+   "quote-build",
+   "rfq-to-quote",
+   "root-cause-capa",
+   "supplier-escape-to-alternate-source",
+   "supplier-quote-request",
+   "trade-study-report"
+  ],
+  "hooks": false
+ }
+]

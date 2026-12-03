@@ -1,0 +1,22 @@
+# JP Engineering Skills
+
+Custom Agent Skills for JP (Claude) — packaged as a Claude Code plugin and as zip files for claude.ai.
+
+| Skill | What it does |
+|---|---|
+| `jp-skill-router` | Picks the right skill/plugin/connector per request, with fallbacks and overlap rules |
+| `noi-memory-protocol` | How to read/write the shared Notion memory "Noi" safely (no secrets, AI name + date) |
+| `esp32-embedded` | ESP32/ESP32-S3 pin-hazard checker, power budget, build and bench-test workflow |
+| `circuit-design-check` | LED/divider/RC/wire-drop/LDO calculators + schematic/PCB review checklist |
+| `rf-link-budget` | FSPL, link margin, LoRa sensitivity, max range, Fresnel zone |
+| `network-lab` | VLSM planner + Cisco IOS templates for Packet Tracer labs |
+
+Install (Claude Code):
+```bash
+claude plugin marketplace add ckws4925-dev/OMB-Custom-Releases
+claude plugin install jp-engineering-skills@jp-marketplace
+```
+claude.ai / Cowork: upload `dist/<skill>.zip` in Settings → Skills.
+
+Scripts use the Python standard library only. Tests: `python3 -m pytest tests -q`.
+Reports: `docs/` (audit, registry, install, compatibility, security, benchmark, memory, user guide).
