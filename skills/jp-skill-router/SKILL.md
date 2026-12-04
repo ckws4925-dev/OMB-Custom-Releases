@@ -1,6 +1,6 @@
 ---
 name: jp-skill-router
-description: JP's routing table for picking the right skill, plugin, connector or MCP tool for a request, with fallbacks. Use at the start of any non-trivial task (engineering, code, research, documents, Notion/Google work, design) when more than one tool could apply, or when unsure which skill fits. Skip for one-line questions.
+description: Domain lookup table mapping Jem's engineering and personal work (ESP32, circuits, RF/LoRa, network, power, LF RFID, BOM, telecom, reports, font, Noi memory, documents, research) to the right skill, plugin or connector, with fallbacks and overlap rules. Used by skill-preflight when the domain match is not obvious; also use directly when asked which skill or tool handles something.
 ---
 
 # JP Skill Router

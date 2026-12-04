@@ -4,7 +4,8 @@ Custom Agent Skills for JP (Claude) — packaged as a Claude Code plugin and as 
 
 | Skill | What it does |
 |---|---|
-| `jp-skill-router` | Picks the right skill/plugin/connector per request, with fallbacks and overlap rules |
+| `skill-preflight` | Gate before any task: pick ≤2 skills (process → domain), announce `🧭 สกิล: …`, load, then work. Claude Code: + UserPromptSubmit hook (`hooks/`), off with `JP_PREFLIGHT=off` |
+| `jp-skill-router` | Domain lookup table (skill/plugin/connector per domain) used by skill-preflight |
 | `noi-memory-protocol` | How to read/write the shared Notion memory "Noi" safely (no secrets, AI name + date) |
 | `esp32-embedded` | ESP32/ESP32-S3 pin-hazard checker, power budget, build and bench-test workflow |
 | `circuit-design-check` | LED/divider/RC/wire-drop/LDO calculators + schematic/PCB review checklist |

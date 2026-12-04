@@ -22,13 +22,14 @@ def frontmatter(path):
 
 
 def installed_names():
-    names = set()
+    """name -> list of SKILL.md texts installed elsewhere (claude.ai sync, other plugins)."""
+    names = {}
     for p in glob.glob(os.path.expanduser("~/.claude/**/SKILL.md"), recursive=True):
         if "jp-marketplace" in p or "jp-engineering-skills" in p:
-            continue  # our own installed copy, not a duplicate
-        fm, _ = frontmatter(p)
+            continue  # our own installed plugin copy
+        fm, text = frontmatter(p)
         if fm and "name" in fm:
-            names.add(fm["name"].strip())
+            names.setdefault(fm["name"].strip(), []).append(text)
     return names
 
 
@@ -37,18 +38,22 @@ def check():
     for d in sorted(os.listdir(SK)):
         p = os.path.join(SK, d, "SKILL.md")
         fm, text = frontmatter(p)
-        prob = []
+        prob, note = [], []
         if not fm:
             prob.append("missing frontmatter")
         else:
             if fm.get("name") != d: prob.append(f"name '{fm.get('name')}' != dir '{d}'")
             if not re.fullmatch(r"[a-z0-9-]{1,64}", fm.get("name", "")): prob.append("bad name")
             if len(fm.get("description", "")) > 1024: prob.append("description > 1024 chars")
-            if d in inst: prob.append("DUPLICATE of an installed skill name")
+            if d in inst:
+                if text in inst[d]:
+                    note.append("synced copy up to date")
+                else:
+                    note.append("installed copy differs -> re-upload dist/%s.zip" % d)
         for f in glob.glob(os.path.join(SK, d, "**", "*"), recursive=True):
             if os.path.isfile(f) and SECRET.search(open(f, errors="ignore").read()):
                 prob.append(f"possible secret in {os.path.relpath(f, ROOT)}")
-        print(f"{'FAIL' if prob else 'OK  '} {d}" + ("" if not prob else ": " + "; ".join(prob)))
+        print(f"{'FAIL' if prob else 'OK  '} {d}" + ("" if not prob else ": " + "; ".join(prob)) + ("" if not note else "  (" + "; ".join(note) + ")"))
         errs += bool(prob)
     return 1 if errs else 0
 

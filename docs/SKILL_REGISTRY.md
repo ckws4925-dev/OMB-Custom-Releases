@@ -5,10 +5,11 @@ Updated 2026-12-03 by JP (Claude). Re-check with `python3 tools/skill_registry.p
 Legend — Status: ✅ installed · 🟡 pending user approval (install card shown) · ⏭ skipped (duplicate/covered) · ❓ not found / not verified · 🔐 needs account/paid/privileged approval · ⛔ failed security review
 Source tier: A = Anthropic · P = partner · C = community · U = user custom
 
-## Custom skills (this repo, plugin `jp-engineering-skills` v2.0.0)
+## Custom skills (this repo, plugin `jp-engineering-skills` v2.1.0)
 | Skill | Purpose | Scripts | Tests | Status |
 |---|---|---|---|---|
-| jp-skill-router | intent → skill/tool routing + fallbacks | — | — | ✅ Code (verified load) · zip ready for claude.ai |
+| skill-preflight | gate: pick + load ≤2 skills before work; hook in Code | hooks/preflight_reminder.py | 3 | 🆕 v2.1 · zip ready |
+| jp-skill-router | domain → skill/tool table (used by preflight) | — | — | ✅ Code (verified load) · zip ready for claude.ai |
 | noi-memory-protocol | read/write rules + page IDs for Noi | — | benchmark noi_id ✅ | ✅ Code · zip ready |
 | esp32-embedded | ESP32/S3 pin hazards, power, build, test plan | esp32_pin_check.py | 5 | ✅ Code · zip ready |
 | circuit-design-check | LED/divider/RC/wire/LDO + schematic checklist | circuit_calc.py | 5 | ✅ Code · zip ready |

@@ -1,7 +1,7 @@
 {
   "name": "jp-engineering-skills",
-  "version": "2.0.0",
-  "description": "JP custom skills: skill router, Noi memory protocol, ESP32/embedded, circuit checks, RF link budget, network lab, power/battery, LF RFID coil, BOM cost, telecom calc, Thai engineering report, handwriting font.",
+  "version": "2.1.0",
+  "description": "JP custom skills: skill preflight gate (+ prompt hook), skill router, Noi memory protocol, ESP32/embedded, circuit checks, RF link budget, network lab, power/battery, LF RFID coil, BOM cost, telecom calc, Thai engineering report, handwriting font.",
   "author": { "name": "JP (Claude) for Jem" },
   "license": "MIT",
   "skills": "./skills/"

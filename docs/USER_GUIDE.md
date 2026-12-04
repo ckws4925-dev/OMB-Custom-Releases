@@ -5,13 +5,19 @@
 ## สิ่งที่ต้องทำเอง (3 ขั้น)
 1. **อนุมัติ plugin** ในการ์ดที่ JP ส่งในแชต (แนะนำติ๊กออก skill-creator เพราะมีแล้ว) → จะ sync ไป Chat/Cowork/Code อัตโนมัติ
 2. **อัปโหลด custom skills ไป claude.ai** (ให้ใช้ใน Chat + Cowork):
-   claude.ai → Settings → Capabilities → Skills → Upload (ชื่อเมนูอาจต่างเล็กน้อย) → เลือกไฟล์ใน `dist/*.zip` ทีละไฟล์ (12 ไฟล์ — v2 เพิ่ม 6) ตรวจ SHA256 ใน `dist/SHA256SUMS`
+   claude.ai → Settings → Capabilities → Skills → Upload (ชื่อเมนูอาจต่างเล็กน้อย) → เลือกไฟล์ใน `dist/*.zip` ทีละไฟล์ (13 ไฟล์ — v2 เพิ่ม 6, v2.1 เพิ่ม skill-preflight + อัปเดต jp-skill-router) ตรวจ SHA256 ใน `dist/SHA256SUMS`
 3. **Claude Code บนโน้ตบุ๊ก** (ถ้าใช้):
    ```bash
    claude plugin marketplace add ckws4925-dev/OMB-Custom-Releases
    claude plugin install jp-engineering-skills@jp-marketplace
    ```
    (ใช้ได้หลัง merge branch นี้เข้า default branch หรือระบุ branch ตามเอกสาร Claude Code)
+
+## ให้ Claude เลือกสกิลก่อนลงมือ (skill-preflight)
+- **Claude Code:** ติดตั้ง plugin แล้วจบ — hook เตือนทุก prompt ที่เป็นงาน (เงียบเมื่อพิมพ์ ok/ขอบคุณ/คำสั่ง `/`) · ปิดชั่วคราว: `export JP_PREFLIGHT=off`
+- **claude.ai Chat / Cowork:** อัปโหลด `dist/skill-preflight.zip` แล้วเพิ่มบรรทัดนี้ใน Settings → Profile → personal preferences:
+  > ก่อนเริ่มงานที่ไม่ใช่คำถามสั้น ๆ ให้ใช้สกิล skill-preflight เลือกและโหลดสกิลที่เหมาะสม (ไม่เกิน 2 ตัว) แล้วบอกบรรทัดเดียวว่าใช้สกิลอะไร ก่อนลงมือทำ
+- ผลที่เห็น: บรรทัดแรกของคำตอบจะเป็น `🧭 สกิล: …` บอกว่าเลือกอะไรและทำไม
 
 ## ใช้งาน
 ไม่ต้องเรียกชื่อสกิล — พิมพ์งานตามปกติ เช่น
