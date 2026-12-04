@@ -1,0 +1,15 @@
+{
+ "cfg": "new",
+ "id": "neg_fact",
+ "work": false,
+ "skills": [],
+ "tools": [],
+ "skill_before_work": false,
+ "matched_expected": true,
+ "compass_line": false,
+ "hook_ctx_seen": true,
+ "cost_usd": 0.1904936,
+ "out_tok": 142,
+ "wall_s": 4.7,
+ "result": "TCP ส่งข้อมูลแบบเชื่อมต่อก่อน ตรวจว่าถึงจริง และเรียงลำดับให้ จึงช้ากว่าแต่ข้อมูลครบ ส่วน UDP ส่งทันทีไม่ตรวจอะไร จึงเร็วแต่ข้อมูลอาจหายหรือสลับลำดับได้"
+}

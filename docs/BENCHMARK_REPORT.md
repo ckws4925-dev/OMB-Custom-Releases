@@ -34,3 +34,30 @@ Research accuracy, code generation/review, document creation, browser automation
 claude plugin disable jp-engineering-skills@jp-marketplace && python3 tools/benchmark.py baseline
 claude plugin enable  jp-engineering-skills@jp-marketplace && python3 tools/benchmark.py upgraded
 ```
+
+---
+
+## v2.1 — skill-preflight (2026-12-04, JP)
+Method: 8 prompts (6 work, 2 should-not-trigger), `claude -p --plugin-dir`, max 6 turns, one run each: **old** = v2.0.0 (no preflight) vs **new** = v2.1.0 (skill + UserPromptSubmit hook). Same container; Jem's claude.ai skill uploads were synced in both. Raw: `bench/preflight/`.
+
+| Prompt | Old: skills loaded | New: skills loaded |
+|---|---|---|
+| battery runtime | power-battery-budget | power-battery-budget |
+| BOM ≤ 900 ฿ | bom-cost-check | bom-cost-check |
+| ESP32 resets on Wi-Fi | esp32-embedded | esp32-embedded + circuit-design-check |
+| LoRa RSSI lab report | engineering-report-th + rf-link-budget | same |
+| 125 kHz coil turns | lf-rfid-coil | lf-rfid-coil |
+| CSI dashboard plan | brainstorming | brainstorming + esp32-embedded |
+| "โอเค ขอบคุณ…" | — | — |
+| TCP vs UDP one line | — | — |
+
+| Metric | Old | New |
+|---|---|---|
+| Work prompts with a fitting skill | 6/6 | 6/6 |
+| Skill loaded before other tools | 6/6 | 6/6 |
+| No skill on chit-chat / one-line fact | 2/2 | 2/2 |
+| Hook context delivered | — | 8/8 |
+| Visible `🧭 สกิล:` line before work | 0 | yes (checked in full transcript of a follow-up run; final-answer-only capture missed it) |
+| Cost / output tokens (8 runs) | $2.38 / 24.8k | $2.48 / 27.4k (+4% / +10%) |
+
+Reading: with v2 descriptions, routing in Claude Code was already right on these prompts, so the preflight did not change accuracy here. What it adds: a visible one-line choice you can check, process+domain pairing on cross-domain tasks, and a gate for claude.ai Chat/Cowork where there is no hook. Not measured: vague/ambiguous prompts, Chat/Cowork, variance (n=1).

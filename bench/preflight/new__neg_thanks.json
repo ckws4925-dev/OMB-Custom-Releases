@@ -1,0 +1,15 @@
+{
+ "cfg": "new",
+ "id": "neg_thanks",
+ "work": false,
+ "skills": [],
+ "tools": [],
+ "skill_before_work": false,
+ "matched_expected": true,
+ "compass_line": false,
+ "hook_ctx_seen": true,
+ "cost_usd": 0.19552640000000002,
+ "out_tok": 173,
+ "wall_s": 5.6,
+ "result": "ยินดีครับ 😊 ลองทำได้เลย ถ้าติดตรงไหนหรือผลไม่ออกตามที่คิด ส่ง error, รูป หรือค่าที่วัดได้มาได้เลยครับ เดี๋ยวช่วยดูต่อให้ ขอให้ทำผ่านนะครับ 👍"
+}

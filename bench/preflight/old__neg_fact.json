@@ -1,0 +1,15 @@
+{
+ "cfg": "old",
+ "id": "neg_fact",
+ "work": false,
+ "skills": [],
+ "tools": [],
+ "skill_before_work": false,
+ "matched_expected": true,
+ "compass_line": false,
+ "hook_ctx_seen": false,
+ "cost_usd": 0.1931704,
+ "out_tok": 128,
+ "wall_s": 5.3,
+ "result": "TCP เชื่อมต่อก่อนส่งและรับประกันว่าข้อมูลถึงครบ ถูกลำดับ (ช้ากว่า) ส่วน UDP ส่งไปเลยโดยไม่รับประกัน จึงเร็วกว่าแต่ข้อมูลอาจหายหรือสลับลำดับได้"
+}

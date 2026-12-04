@@ -1,0 +1,10 @@
+[
+ {"id":"debug_reset","work":true,"expect":["systematic-debugging","esp32","power-battery"],"prompt":"บอร์ด ESP32-S3 ของผมรีเซ็ตเองทุกครั้งที่เปิด WiFi ใช้ถ่าน 18650 ผ่าน AMS1117-3.3 ช่วยหาสาเหตุและวิธีแก้หน่อย"},
+ {"id":"battery","work":true,"expect":["power-battery"],"prompt":"แบต 2000mAh ESP32 ตื่นมาส่ง LoRa 1 วิ ทุก 10 นาที กินไฟตอนส่ง 120mA ตอนหลับ 15uA อยู่ได้กี่วัน"},
+ {"id":"lab_report","work":true,"expect":["engineering-report","rf-link"],"prompt":"ช่วยเขียนสรุปผลการทดลองวัด RSSI LoRa 923MHz SF9 ที่ระยะ 100/300/500 ม. ได้ -85/-98/-110 dBm เทียบกับค่าทฤษฎี เป็นรายงานส่งอาจารย์"},
+ {"id":"plan_dashboard","work":true,"expect":["brainstorming","writing-plans","feature-dev","frontend"],"prompt":"อยากทำเว็บ dashboard แสดงข้อมูล Wi-Fi CSI จาก ESP32 ผ่าน serial แบบเรียลไทม์ ช่วยวางแผนว่าจะเริ่มยังไงก่อน"},
+ {"id":"lf_coil","work":true,"expect":["lf-rfid"],"prompt":"ขดลวด 125kHz วงกลมเส้นผ่านศูนย์กลาง 35 มม. ลวด 0.25 มม. ต้องพันกี่รอบให้ได้ 345uH แล้วใช้ C เท่าไร"},
+ {"id":"bom","work":true,"expect":["bom-cost"],"prompt":"เช็ก BOM นี้ให้หน่อย งบ 900 บาท: ESP32-S3 250 บาท, LoRa SX1276 220 บาท x2, จอ ST7789 150, ถ่าน 18650 90 x2 รวมค่าส่ง 50"},
+ {"id":"neg_thanks","work":false,"expect":[],"prompt":"โอเค ขอบคุณมากครับ เดี๋ยวลองทำดู"},
+ {"id":"neg_fact","work":false,"expect":[],"prompt":"TCP กับ UDP ต่างกันยังไง ตอบสั้นๆ บรรทัดเดียว"}
+]
